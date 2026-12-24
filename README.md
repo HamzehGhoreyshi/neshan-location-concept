@@ -4,7 +4,7 @@ What if the location pin of [Neshan](https://neshan.org), the Iranian map app, c
 
 **Live:** https://neshan-location-concept.vercel.app
 
-<a href="https://neshan-location-concept.vercel.app"><img src="docs/demo.webp" alt="A location pin with Neshan's logo as a hat travels across a 3D map from Tehran to the Caspian Sea, celebrates, and sleeps on the way home at night" width="100%"></a>
+<a href="https://neshan-location-concept.vercel.app"><img src="og-image.jpg" alt="A location pin with Neshan's logo as a hat travels across a 3D map from Tehran to the Caspian Sea, celebrates, and sleeps on the way home at night" width="100%"></a>
 
 ## How it works
 

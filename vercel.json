@@ -1,4 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": { "deploymentEnabled": false }
+  "buildCommand": "test -f fonts/Ravi-Bold.woff2 || curl -fsS --create-dirs -o fonts/Ravi-Bold.woff2 https://neshan-location-concept.vercel.app/fonts/Ravi-Bold.woff2",
+  "outputDirectory": "."
 }

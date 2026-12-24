@@ -17,13 +17,13 @@ Project summary lives in: `~/Desktop/AI/ai-os/10_context/projects/neshan-locatio
   - http://localhost:5198/?export → `exports/neshan-location.mp4`, 1080×1080 (LinkedIn, Instagram, Telegram)
   - http://localhost:5198/?export=post → `exports/neshan-location-post.mp4`, 1080×1350 (Instagram post)
   - http://localhost:5198/?export=story → `exports/neshan-location-story.mp4`, 1080×1920 (Instagram story)
-- How to deploy it: `vercel deploy --prod` in this folder, on this Mac → https://neshan-location-concept.vercel.app. The Ravi font is not in git, so `vercel.json` turns off deploys from GitHub.
+- How to deploy it: push to `main`; Vercel is connected to the repo and updates https://neshan-location-concept.vercel.app. The Ravi font is not in git, so the build copies it from the live page (`vercel.json`); if it is missing there the build stops and the old version stays online. Then run `vercel deploy --prod` once on this Mac, which uploads `fonts/`.
 - Repo: https://github.com/HamzehGhoreyshi/neshan-location-concept (public)
 - Rules specific to this project:
   - Development project: turn on PonyTail at session start (`/ponytail full`) — see `~/Desktop/AI/ai-os/30_skills/ponytail/SKILL.md`.
   - Idle motion in the shader uses whole multiples of `phase`, otherwise the loop jumps.
   - The map is drawn by hand from real coordinates and is simplified. Do not present it as Neshan's data. Keep the «کانسپت غیررسمی» note.
-  - Font: Ravi Bold for map labels and page (Hamzeh's license, paid). Never commit it: `fonts/` is git-ignored, so deploy from this Mac. If the file is missing, copy `Ravi-Bold.woff2` from `experiments/word-capsule-animation/word-capsule-fonts/`.
+  - Font: Ravi Bold for map labels and page (Hamzeh's license, paid). Never commit it: `fonts/` is git-ignored. If the file is missing on this Mac, copy `Ravi-Bold.woff2` from `experiments/word-capsule-animation/word-capsule-fonts/`.
   - Portfolio link: the page must show `https://hamzeh.framer.ai/?utm_source=neshan-location-concept&utm_medium=referral`. Check it before every deploy.
 
 ## Session end (in addition to the AI OS routine)
