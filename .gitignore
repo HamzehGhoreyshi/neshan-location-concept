@@ -1,0 +1,5 @@
+exports/
+# Ravi is a paid font: it stays on this Mac, never in the repo
+fonts/
+.vercel
+.DS_Store

@@ -1,0 +1,6 @@
+# Only the page goes online. This file replaces .gitignore for the upload, so the Ravi font in fonts/ is included
+.git
+exports
+tools
+docs
+*.md

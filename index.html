@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نشانِ نشان | کانسپت غیررسمی</title>
+  <meta name="description" content="کانسپت غیررسمی: پینِ نشان جان می‌گیرد، از تهران راه می‌افتد و به دریای خزر می‌رسد.">
+  <link rel="icon" href="favicon.png">
+  <meta property="og:title" content="نشانِ نشان | کانسپت غیررسمی">
+  <meta property="og:description" content="کانسپت غیررسمی: پینِ نشان جان می‌گیرد، از تهران راه می‌افتد و به دریای خزر می‌رسد.">
+  <meta property="og:url" content="https://neshan-location-concept.vercel.app/">
+  <meta property="og:image" content="https://neshan-location-concept.vercel.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    @font-face { font-family: Ravi; src: url(fonts/Ravi-Bold.woff2); }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #f3f6f8; font: 13px Ravi, sans-serif; }
+    canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .6s; }
+    .ready canvas { opacity: 1; }
+    footer { position: fixed; inset: auto 0 18px; text-align: center; }
+    footer span { padding: 8px 16px; border-radius: 99px; background: #ffffffd9; color: #234d69; }
+    a { color: #c23a4a; }
+    .sorry { display: none; padding: 40vh 24px 0; text-align: center; }
+    .unsupported .sorry { display: block; } .unsupported canvas { display: none; }
+  </style>
+</head>
+<body>
+  <canvas role="img" aria-label="پین نشان با کلاهی شبیه لوگوی نشان، روی نقشه از تهران تا دریای خزر سفر می‌کند"></canvas>
+  <p class="sorry">مرورگر شما از WebGL 2 پشتیبانی نمی‌کند.</p>
+  <footer><span>کانسپت غیررسمی برای نشان، کار <a href="https://hamzeh.framer.ai/?utm_source=neshan-location-concept&utm_medium=referral">حمزه</a></span></footer>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
